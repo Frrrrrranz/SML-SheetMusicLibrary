@@ -34,4 +34,3 @@ venv/
 # Environment files (包含敏感信息)
 .env
 .env.local
-backend/.env

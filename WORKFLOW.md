@@ -29,7 +29,7 @@ Expected latest commit email: `Frrrrrranz@users.noreply.github.com`
 ```bash
 git config user.email "Frrrrrranz@users.noreply.github.com"
 git commit --amend --no-edit --reset-author
-git push origin main
+git push origin HEAD
 ```
 
 ### Optional: make it global

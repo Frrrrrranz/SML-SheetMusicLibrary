@@ -38,10 +38,16 @@ SML-APP 是一个以乐谱与录音管理为核心的应用，支持 Windows 桌
 - 录音文件支持常见格式，如 `mp3`、`mp4`、`flac`、`wav`、`m4a`、`aac`
 - 支持本地离线使用，也支持云端资源浏览与同步
 
+## 仓库边界
+
+本仓库以展示站前端为主。应用后端、数据库 schema 与 AI 函数由 [SML-APP](https://github.com/Frrrrrranz/SML-APP) 维护。
+
+现有 Supabase 保活工作流仍在本仓库运行；在迁移到主应用仓库并确认新任务正常运行前保留它。
+
 ## 本地运行
 
 ```bash
-npm install
+npm ci
 npm run dev
 ```
 
